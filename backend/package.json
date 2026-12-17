@@ -19,7 +19,7 @@
     "setup": "npm run seed:report-types && npm run seed:criteria && npm run seed:plan-criteria"
   },
   "dependencies": {
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "jsonwebtoken": "^9.0.3",
     "qrcode": "^1.5.4"
   },
